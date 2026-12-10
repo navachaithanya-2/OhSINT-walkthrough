@@ -46,7 +46,7 @@ A simple way to think about it: every OSINT investigation is a loop of **find a 
 
 | Tool | What it does | Why we need it here |
 |---|---|---|
-| **ExifTool** | Reads (and writes) metadata hidden inside files: camera model, GPS, author, copyright, software, timestamps. | The task file is a plain image, but its metadata contains the first lead. |
+| **`exifTool`** | Reads (and writes) metadata hidden inside files: camera model, GPS, author, copyright, software, timestamps. | The task file is a plain image, but its metadata contains the first lead. |
 | **`strings`** | Prints human-readable text found inside a binary file. | A quick check for anything hidden in the raw bytes of the image. |
 | **Search engine** | Finding every public page that mentions a username. | Pivoting from one name to the person's other accounts. |
 | **GitHub** | Public profiles and READMEs often leak location, email and personal links. | Gave the city, email address and blog link. |
@@ -267,5 +267,5 @@ Useful sites: [wigle.net](https://wigle.net) · [GitHub](https://github.com) · 
 
 ---
 
-*Written by **YOUR NAME** · December 2026 · Part of my hands-on cybersecurity learning journey.*  
+*Written by **NAVACHAITHANYA** · December 2026 · Part of my hands-on cybersecurity learning journey.*  
 *This room uses a fictional persona created by TryHackMe for educational purposes. Only practise OSINT on targets you are authorised to investigate.*
