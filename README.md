@@ -9,7 +9,7 @@
 | **Room** | OhSINT |
 | **Category** | OSINT (Open-Source Intelligence) |
 | **Difficulty** | Easy |
-| **Tools used** | ExifTool, `strings`, search engine, GitHub, WordPress blog, WiGLE.net |
+| **Tools used** | `exifTool`, `strings`, Search Engine, GitHub, WordPress blog, WiGLE.net |
 | **Attack box** | Kali Linux |
 
 > ⚠️ **Spoiler warning:** this page contains every answer for the room. Try it yourself first, then come back and compare notes.
